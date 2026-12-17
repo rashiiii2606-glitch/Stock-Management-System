@@ -1,5 +1,5 @@
 
-#include "../include/Database.h"
+#include "../include/database.h"
 #include <iostream>
 
 using namespace std;
