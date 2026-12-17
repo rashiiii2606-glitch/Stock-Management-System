@@ -100,6 +100,7 @@ void Inventory::updateProductDetails(){
         int price ;
         cout<<"Enter new name: " << endl;
         cin.ignore();
+        getline(cin,name);
         cout<<"Enter new category: " << endl;
         getline(cin, category);
         cout<<"Enter new Price: " << endl;
