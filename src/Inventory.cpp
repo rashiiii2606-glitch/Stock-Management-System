@@ -41,7 +41,7 @@ void Inventory ::addProduct(){
 }
 
 
-void Inventory:: deleteProduct(){
+void Inventory::deleteProduct(){
   
     int id ;
     cout << "\nEnter Product ID to delete: ";
@@ -132,13 +132,13 @@ void Inventory::StockIN(){
 
 void Inventory::StockOUT(){
  int id ;
- cout <<"Enter ID to increase stock : " << endl;
+ cout <<"Enter ID to decrease stock : " << endl;
  cin>>id;
  for(auto &product: Products){
     
     if(id == product.getProductID()){
     int quantity;
-    cout <<"Enter quantity to add: " << endl;
+    cout <<"Enter quantity to remove: " << endl;
     cin>>quantity;
     
     product.RemoveStock(quantity);
@@ -159,7 +159,7 @@ void Inventory::LowStockAlert(){
     for( auto &product: Products ){
         if(product.getQuantity()<threshold){
             found=true ;
-            cout<<"product.getProductID()" << endl;
+            cout<<product.getProductID() << endl;
         }
     }   
     if(found==false)
